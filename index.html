@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REI DAS PEÇAS AUTOMOTIVAS - Airbags e Capas de Volante</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            line-height: 1.5;
+        }
+
+        body {
+            background: white;
+            color: #1f2937;
+        }
+
+        .container {
+            max-width: 56rem;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        header {
+            padding-top: 2rem;
+            padding-bottom: 3rem;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            header {
+                padding-top: 3rem;
+                padding-bottom: 3rem;
+            }
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            margin-bottom: 1.5rem;
+            background: #fefce8;
+            border: 2px solid #FFD400;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: bold;
+            color: black;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1;
+            margin-bottom: 1rem;
+            color: black;
+        }
+
+        @media (min-width: 768px) {
+            h1 {
+                font-size: 4.5rem;
+            }
+        }
+
+        .subtitle {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #FFD400;
+            margin-bottom: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .subtitle {
+                font-size: 1.5rem;
+            }
+        }
+
+        .description {
+            font-size: 1.125rem;
+            color: #4b5563;
+            margin-bottom: 0.5rem;
+            line-height: 1.625;
+            max-width: 48rem;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        @media (min-width: 768px) {
+            .description {
+                font-size: 1.25rem;
+            }
+        }
+
+        .description strong {
+            color: black;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .image-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+        }
+
+        .image-container {
+            background: linear-gradient(to bottom right, #fefce8, white, transparent);
+            border-radius: 1.5rem;
+            overflow: hidden;
+            height: 18rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid #FFD400;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        @media (min-width: 768px) {
+            .image-container {
+                height: 20rem;
+            }
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cta-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            width: 100%;
+            background: #FFD400;
+            color: black;
+            font-weight: 900;
+            font-size: 1.5rem;
+            padding: 1.75rem 2rem;
+            border: none;
+            border-radius: 1rem;
+            transition: all 0.15s ease;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        @media (min-width: 768px) {
+            .cta-button {
+                font-size: 1.875rem;
+            }
+        }
+
+        .cta-button:hover {
+            background: #e6bf00;
+            box-shadow: 0 35px 60px -15px rgba(0, 0, 0, 0.3);
+            transform: translateY(-3px);
+        }
+
+        .cta-button:active {
+            transform: scale(0.95);
+        }
+
+        .subtext {
+            text-align: center;
+            color: #4b5563;
+            font-size: 0.875rem;
+            margin-top: 1.5rem;
+            font-weight: 600;
+        }
+
+        @media (min-width: 768px) {
+            .subtext {
+                font-size: 1rem;
+            }
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        @media (min-width: 768px) {
+            section {
+                padding: 5rem 0;
+            }
+        }
+
+        .why-section {
+            border-top: 2px solid #f3f4f6;
+            border-bottom: 2px solid #f3f4f6;
+        }
+
+        h2 {
+            font-size: 2.25rem;
+            font-weight: 900;
+            color: black;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            h2 {
+                font-size: 3rem;
+            }
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .why-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+        }
+
+        .why-item {
+            background: linear-gradient(to bottom right, #fefce8, white);
+            border: 2px solid #FFD400;
+            border-radius: 1rem;
+            padding: 1.75rem 2rem;
+            display: flex;
+            gap: 1rem;
+            transition: box-shadow 0.2s ease;
+        }
+
+        @media (min-width: 768px) {
+            .why-item {
+                padding: 2rem;
+                gap: 1.5rem;
+            }
+        }
+
+        .why-item:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .why-number {
+            flex-shrink: 0;
+            width: 3rem;
+            height: 3rem;
+            background: #FFD400;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            color: black;
+            font-size: 1.125rem;
+        }
+
+        .why-content h3 {
+            font-size: 1.25rem;
+            font-weight: 900;
+            color: black;
+            margin-bottom: 0.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .why-content h3 {
+                font-size: 1.5rem;
+            }
+        }
+
+        .why-content p {
+            color: #4b5563;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        @media (min-width: 768px) {
+            .why-content p {
+                font-size: 1.125rem;
+            }
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            .benefits {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 1rem;
+            }
+        }
+
+        .benefit-card {
+            background: linear-gradient(to bottom right, #fefce8, white);
+            border: 2px solid #fef3c7;
+            border-radius: 0.75rem;
+            padding: 1rem 1.5rem;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        @media (min-width: 768px) {
+            .benefit-card {
+                padding: 1.5rem 2rem;
+            }
+        }
+
+        .benefit-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            border-color: #FFD400;
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .benefit-title {
+            font-weight: bold;
+            font-size: 0.875rem;
+            color: black;
+        }
+
+        @media (min-width: 768px) {
+            .benefit-title {
+                font-size: 1rem;
+            }
+        }
+
+        .benefit-desc {
+            font-size: 0.75rem;
+            color: #4b5563;
+            margin-top: 0.25rem;
+        }
+
+        @media (min-width: 768px) {
+            .benefit-desc {
+                font-size: 0.875rem;
+            }
+        }
+
+        .models-section {
+            background: linear-gradient(to bottom, #f9fafb, white);
+            border-radius: 1.5rem;
+            padding: 2rem 1.5rem;
+            border: 2px solid #f3f4f6;
+            margin-left: -1rem;
+            margin-right: -1rem;
+        }
+
+        @media (min-width: 768px) {
+            .models-section {
+                padding: 3rem 2rem;
+                margin-left: 0;
+                margin-right: 0;
+            }
+        }
+
+        .models-intro {
+            text-align: center;
+            font-size: 1.125rem;
+            color: #4b5563;
+            margin-bottom: 3rem;
+            font-weight: 600;
+        }
+
+        @media (min-width: 768px) {
+            .models-intro {
+                font-size: 1.25rem;
+            }
+        }
+
+        .models-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+            margin-bottom: 2.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .models-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 1rem;
+            }
+        }
+
+        .model-item {
+            background: white;
+            border: 2px solid #FFD400;
+            border-radius: 0.5rem;
+            padding: 0.75rem 1rem;
+            text-align: center;
+            font-weight: bold;
+            color: black;
+            font-size: 0.875rem;
+            transition: all 0.2s ease;
+        }
+
+        @media (min-width: 768px) {
+            .model-item {
+                font-size: 1rem;
+            }
+        }
+
+        .model-item:hover {
+            background: #fefce8;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .more-models {
+            background: black;
+            border-radius: 1rem;
+            padding: 2rem 2.5rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .more-models {
+                padding: 2.5rem 3rem;
+            }
+        }
+
+        .more-models p:first-child {
+            color: white;
+            font-size: 1.125rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        @media (min-width: 768px) {
+            .more-models p:first-child {
+                font-size: 1.25rem;
+            }
+        }
+
+        .more-models p:nth-child(2) {
+            color: #d1d5db;
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .more-models p:nth-child(2) {
+                font-size: 1.125rem;
+            }
+        }
+
+        .more-models .cta-button {
+            background: #FFD400;
+            font-size: 1.125rem;
+            padding: 1rem 2rem;
+            display: inline-flex;
+            width: auto;
+        }
+
+        .steps-grid {
+            position: relative;
+            max-width: 42rem;
+            margin: 0 auto 3rem;
+        }
+
+        .step {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+
+        @media (min-width: 768px) {
+            .step {
+                gap: 2rem;
+                margin-bottom: 3rem;
+            }
+        }
+
+        .step-connector {
+            position: absolute;
+            left: 1.75rem;
+            top: 5rem;
+            width: 0.25rem;
+            height: 4rem;
+            background: linear-gradient(to bottom, #FFD400, #fef08a);
+        }
+
+        @media (min-width: 768px) {
+            .step-connector {
+                left: 2rem;
+                height: 5rem;
+            }
+        }
+
+        .step:last-child .step-connector {
+            display: none;
+        }
+
+        .step-number {
+            flex-shrink: 0;
+            width: 4rem;
+            height: 4rem;
+            background: linear-gradient(to bottom right, #FFD400, #facc15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            color: black;
+            font-size: 1.875rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        @media (min-width: 768px) {
+            .step-number {
+                width: 5rem;
+                height: 5rem;
+                font-size: 2.25rem;
+            }
+        }
+
+        .step-content {
+            padding-top: 0.5rem;
+            flex-grow: 1;
+        }
+
+        @media (min-width: 768px) {
+            .step-content {
+                padding-top: 0.75rem;
+            }
+        }
+
+        .step-icon {
+            font-size: 1.875rem;
+            font-weight: 900;
+            color: black;
+            margin-bottom: 0.25rem;
+        }
+
+        @media (min-width: 768px) {
+            .step-icon {
+                font-size: 2.25rem;
+            }
+        }
+
+        .step-title {
+            font-size: 1.25rem;
+            font-weight: 900;
+            color: black;
+            margin-bottom: 0.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .step-title {
+                font-size: 1.5rem;
+            }
+        }
+
+        .step-desc {
+            color: #4b5563;
+            font-size: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .step-desc {
+                font-size: 1.125rem;
+            }
+        }
+
+        .final-cta {
+            background: black;
+            border-radius: 1rem;
+            padding: 2rem 2rem;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .final-cta {
+                padding: 3rem;
+            }
+        }
+
+        .final-cta h3 {
+            font-size: 1.875rem;
+            font-weight: 900;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        @media (min-width: 768px) {
+            .final-cta h3 {
+                font-size: 2.25rem;
+            }
+        }
+
+        .final-cta p {
+            color: #d1d5db;
+            font-size: 1rem;
+            margin-bottom: 2rem;
+            max-width: 42rem;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.625;
+        }
+
+        @media (min-width: 768px) {
+            .final-cta p {
+                font-size: 1.25rem;
+            }
+        }
+
+        .final-cta .cta-button {
+            margin: 0 auto;
+            display: inline-flex;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 0 4rem;
+            border-top: 3px solid #e5e7eb;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 768px) {
+            footer {
+                padding: 4rem 0;
+            }
+        }
+
+        footer h2 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        @media (min-width: 768px) {
+            footer h2 {
+                font-size: 3rem;
+            }
+        }
+
+        .footer-subtitle {
+            color: #4b5563;
+            font-size: 1.125rem;
+            font-weight: bold;
+            margin-bottom: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .footer-subtitle {
+                font-size: 1.25rem;
+            }
+        }
+
+        .footer-contact {
+            background: linear-gradient(to right, #fefce8, white);
+            border: 2px solid #FFD400;
+            border-radius: 1rem;
+            padding: 1.5rem 2rem;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .footer-contact {
+                padding: 2rem 2.5rem;
+            }
+        }
+
+        .footer-label {
+            color: #4b5563;
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        @media (min-width: 768px) {
+            .footer-label {
+                font-size: 1.125rem;
+            }
+        }
+
+        .footer-phone {
+            color: black;
+            font-weight: 900;
+            font-size: 1.5rem;
+            text-decoration: none;
+            transition: color 0.15s ease;
+        }
+
+        @media (min-width: 768px) {
+            .footer-phone {
+                font-size: 1.875rem;
+            }
+        }
+
+        .footer-phone:hover {
+            color: #FFD400;
+        }
+
+        .footer-hours {
+            color: #4b5563;
+            font-size: 0.875rem;
+            margin-top: 0.75rem;
+            font-weight: 600;
+        }
+
+        @media (min-width: 768px) {
+            .footer-hours {
+                font-size: 1rem;
+            }
+        }
+
+        footer p:last-child {
+            color: #6b7280;
+            font-size: 0.875rem;
+        }
+
+        @media (min-width: 768px) {
+            footer p:last-child {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="badge">
+                <span>✓</span>
+                <span>Fornecedor Oficial - Referência do Mercado</span>
+            </div>
+
+            <h1>REI DAS PEÇAS AUTOMOTIVAS</h1>
+
+            <p class="subtitle">Airbags e Capas de Volante para Todos os Modelos</p>
+
+            <p class="description">
+                Somos especialistas em fornecer kits de airbags e capas de volante para mais de <strong>50 modelos de veículos</strong>.
+            </p>
+
+            <p class="description">
+                Seja você procura peças originais ou aftermarket, temos a solução certa para sua oficina ou loja.
+            </p>
+
+            <div class="image-grid">
+                <div class="image-container">
+                    <img src="public/572125537_17850005874585839_4069918409272854522_n.jpg" alt="Peças automotivas REI DAS PEÇAS">
+                </div>
+                <div class="image-container">
+                    <img src="public/574024957_17850025818585839_7561618038697006620_n.jpg" alt="Galpão de peças automotivas REI DAS PEÇAS">
+                </div>
+            </div>
+
+            <a href="https://wa.me/5511921869738" target="_blank" rel="noopener noreferrer" class="cta-button">
+                💬 Solicitar Orçamento no WhatsApp
+            </a>
+
+            <p class="subtext">Resposta em minutos • Atendimento especializado • Sem burocracia</p>
+        </header>
+
+        <section class="why-section">
+            <h2>Por que as Maiores Oficinas Confiam na Gente?</h2>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="why-number">1</div>
+                    <div class="why-content">
+                        <h3>Especialista em Oficinas</h3>
+                        <p>Fornecedor oficial de peças para os maiores centros automotivos</p>
+                    </div>
+                </div>
+                <div class="why-item">
+                    <div class="why-number">2</div>
+                    <div class="why-content">
+                        <h3>Melhor Preço</h3>
+                        <p>Negociamos direto com fabricantes para passar economia para você</p>
+                    </div>
+                </div>
+                <div class="why-item">
+                    <div class="why-number">3</div>
+                    <div class="why-content">
+                        <h3>Garantia Completa</h3>
+                        <p>Todos os produtos com garantia de fábrica</p>
+                    </div>
+                </div>
+                <div class="why-item">
+                    <div class="why-number">4</div>
+                    <div class="why-content">
+                        <h3>Suporte Técnico</h3>
+                        <p>Equipe pronta para tirar dúvidas sobre instalação</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="benefits">
+                <div class="benefit-card">
+                    <div class="benefit-icon">✓</div>
+                    <div class="benefit-title">Todos os Modelos</div>
+                    <div class="benefit-desc">Cobertura completa do mercado</div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <div class="benefit-title">Estoque Pronto</div>
+                    <div class="benefit-desc">Entrega em até 24h</div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏆</div>
+                    <div class="benefit-title">Produtos Premium</div>
+                    <div class="benefit-desc">Kits de qualidade superior</div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚚</div>
+                    <div class="benefit-title">Envio Brasil</div>
+                    <div class="benefit-desc">Para toda federação</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="models-section">
+            <h2>Modelos em Estoque</h2>
+            <p class="models-intro">Mais de 50 modelos disponíveis. Se não vê o seu, nos chama!</p>
+
+            <div class="models-grid">
+                <div class="model-item">Strada</div>
+                <div class="model-item">Strada Nova</div>
+                <div class="model-item">HB20 (2013-2019)</div>
+                <div class="model-item">HB20 (2020+)</div>
+                <div class="model-item">Gol</div>
+                <div class="model-item">Gol Saveiro G8</div>
+                <div class="model-item">Hilux</div>
+                <div class="model-item">Mobi</div>
+                <div class="model-item">Corolla Cross</div>
+                <div class="model-item">Ford Ka</div>
+                <div class="model-item">Argo</div>
+                <div class="model-item">Cronos</div>
+                <div class="model-item">Onix</div>
+                <div class="model-item">Prisma</div>
+                <div class="model-item">Spin</div>
+                <div class="model-item">Tracker</div>
+            </div>
+
+            <div class="more-models">
+                <p>Modelo não listado? Temos muito mais!</p>
+                <p>Trabalhamos com mais de 50 modelos. Nos envie a lista do seu carro e buscaremos a peça perfeita para você.</p>
+                <a href="https://wa.me/5511921869738" target="_blank" rel="noopener noreferrer" class="cta-button">
+                    💬 Consultar Modelo
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2>Como Funciona?</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-connector"></div>
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <div class="step-icon">💬</div>
+                        <h3 class="step-title">Entre em Contato</h3>
+                        <p class="step-desc">Chame no WhatsApp com seu pedido ou dúvida</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-connector"></div>
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <div class="step-icon">🚗</div>
+                        <h3 class="step-title">Confirme o Modelo</h3>
+                        <p class="step-desc">Informe exatamente qual é o carro ou envie foto</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-connector"></div>
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <div class="step-icon">💰</div>
+                        <h3 class="step-title">Receba a Cotação</h3>
+                        <p class="step-desc">Passamos valores, disponibilidade e prazos</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <div class="step-icon">✅</div>
+                        <h3 class="step-title">Pronto para Usar</h3>
+                        <p class="step-desc">Receba a peça em suas mãos, 100% funcional</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="final-cta">
+                <h3>Pronto para Começar?</h3>
+                <p>Mais de 1.000 oficinas e lojas já confiam na REI DAS PEÇAS AUTOMOTIVAS. Seja você também um parceiro nosso.</p>
+                <a href="https://wa.me/5511921869738" target="_blank" rel="noopener noreferrer" class="cta-button">
+                    💬 Falar Agora no WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <h2>REI DAS PEÇAS AUTOMOTIVAS</h2>
+            <p class="footer-subtitle">Especialistas em Airbags e Capas de Volante</p>
+
+            <div class="footer-contact">
+                <p class="footer-label">Atendimento Direto</p>
+                <a href="https://wa.me/5511921869738" class="footer-phone">📱 +55 11 92186-9738</a>
+                <p class="footer-hours">Segunda a Sexta • 8h às 18h</p>
+            </div>
+
+            <p>© 2024 REI DAS PEÇAS AUTOMOTIVAS. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
